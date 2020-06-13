@@ -1,0 +1,1 @@
+I'm enforcing SwiftLint for code legibility! All contributions (if any) must follow SwiftLint rules!
